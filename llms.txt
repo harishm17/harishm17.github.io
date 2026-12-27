@@ -18,7 +18,7 @@
 
 ## Projects
 
-- [ReadableSTEM](https://readablestem.com/): An open-source tool that turns STEM course PDFs, and LaTeX source, into accessible web pages, live as a free beta that anyone can sign in to. It also reads scanned and handwritten pages from their image, sending every equation it reads there to review.
+- [ReadableSTEM](https://readablestem.com/): An open-source tool that turns STEM course PDFs, and LaTeX source, into accessible web pages, live as a free beta that anyone can sign in to. A vision model reads each page, and its reading is checked against the PDF’s own text. Scanned and handwritten pages are converted when the instructor asks for them.
   Source: https://github.com/harishm17/readablestem
 - [Margins](https://studymargins.com/): A study app that makes you try before it helps. From your own course files it plans each day to your exam date and takes you through warm-up, reading, recall, practice and a quiz. It builds a concept graph from those files, so every question and explanation points back to a page you can open. An event-sourced learner model counts only the answers you gave without help, and a practice tutor and a voice coach work from your own attempts. Free, with Google sign-in.
   Source: https://github.com/harishm17/margins
