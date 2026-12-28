@@ -1,12 +1,12 @@
 # Harish Manoharan
 
-> Harish Manoharan, software engineer at Purgo AI in the San Francisco Bay Area: backend services, agentic workflows and evals. UT Dallas and IIT Madras.
+> Harish Manoharan, software engineer in the San Francisco Bay Area: AI agents, their evals and the backend services behind them. UT Dallas and IIT Madras.
 
-- Role: Software engineer at Purgo AI, working on backend services, agentic workflows and evals.
+- Role: Software engineer building AI agents and the backend they run on.
 - Titles: Software Engineer, AI Engineer
 - Location: San Francisco Bay Area
 - Education: M.S. Computer Science, The University of Texas at Dallas, 2026
-- Education: Dual degree: M.Tech Data Science and B.S. Biological Sciences, IIT Madras, 2024
+- Education: M.Tech Data Science and B.S. Biological Sciences (dual degree), IIT Madras, 2024
 - Handle: harishm17 (GitHub, LinkedIn and Lichess)
 
 ## Pages
@@ -18,17 +18,19 @@
 
 ## Projects
 
-- [ReadableSTEM](https://readablestem.com/): An open-source tool that turns STEM course PDFs, and LaTeX source, into accessible web pages, live as a free beta that anyone can sign in to. A vision model reads each page, and its reading is checked against the PDF’s own text. Scanned and handwritten pages are converted when the instructor asks for them.
+- [ReadableSTEM](https://readablestem.com/): An open-source tool that turns math and science PDFs into web pages a screen reader can read, live as a free beta. A vision model reads each page, code checks it against the PDF’s own text layer, and equations become MathML. In tests on 840 typed pages, 97% had no serious error.
   Source: https://github.com/harishm17/readablestem
-- [Margins](https://studymargins.com/): A study app that makes you try before it helps. From your own course files it plans each day to your exam date and takes you through warm-up, reading, recall, practice and a quiz. It builds a concept graph from those files, so every question and explanation points back to a page you can open. An event-sourced learner model counts only the answers you gave without help, and a practice tutor and a voice coach work from your own attempts. Free, with Google sign-in.
+- [Margins](https://studymargins.com/): A study app built on your own course files. Hybrid search over pgvector finds the pages for each topic, FSRS, a spaced-repetition algorithm, schedules the reviews, and a second model checks the tutor’s replies so they don’t give the answer away.
   Source: https://github.com/harishm17/margins
-- [Holdbrief](https://holdbrief.com/): An open-source daily brief on the stocks you follow, for US and Indian markets, with a read-only live demo and sign-in by invitation. After each close it ranks every company against its market’s peers, values the price around a fair zone that widens with uncertainty, and picks Keep, Watch closely or Reconsider by fixed, versioned rules. An LLM writes the explanation from those facts, and a checker removes any sentence that cites a fact not in the data. Each view is logged and graded later against the index.
+- [Holdbrief](https://holdbrief.com/): An open-source brief on about 500 US and Indian stocks: what changed, whether the price is fair, and whether to keep, watch closely or reconsider. Code computes every number and every rating, and a validator rejects any sentence the data doesn’t support.
   Source: https://github.com/harishm17/holdbrief
+- [Sign-Off](https://github.com/harishm17/personal-agent-hack): A shopping agent that buys only within limits another person approves. Two models read each product page and must quote it, code checks the limits, and no cart is created until the approver signs a hash of the order. It won the Superlinked track at a hackathon in November 2026.
 
-## Earlier internships
+## Experience
 
-- Digitus Business Solutions, Software engineer intern, May–Jul 2024: I built four projects for the sales, support, legal and finance teams. A text-to-SQL agent that looks up the schema first and retries failed queries: right answers rose from 52% to 76% on an internal set of 500 questions. A RAG helpdesk assistant that cites documentation, videos and past tickets: median time to resolution fell from 20 minutes to 6. A contract drafting and comparison tool with a reviewer in the loop: legal review fell from 5 days to 2. An integration that sends signed invoices from the QAD ERP to Malaysia’s MyInvois tax system.
-- PwC India, Technology consulting intern, data analytics, May–Jul 2023: I built demand forecasting (an XGBoost and SARIMA ensemble) and customer analytics for a client team. Forecast error (MAPE) came out 15% lower than the baseline across more than 50 products.
+- Purgo AI, Intern for a year, then software engineer, Jun 2025–Nov 2026: The agent reads a data team’s ticket and writes the PySpark, SQL or dbt code for it. The hard part is a table the ticket needs but never mentions. My retrieval reads the SQL of the dbt models it does name and follows their lineage to the missing tables, with no extra model call, and semantic search over Iceberg catalogs finds more. I also built the rules that catch code that would fail on a Databricks cluster, and the step that keeps the best draft when every attempt fails. My retrieval work cut the source tables the agent missed by about 70%. The two products I built are used by life-sciences companies to show a system works before they rely on it for regulated work. One tests a Databricks platform in the customer’s own workspace and ends in a signed report. The other tests an AI model for invented answers, inconsistency, bias and slow responses, against limits the customer sets.
+- Digitus Business Solutions, Software engineer intern, May–Jul 2024: A text-to-SQL agent that went from 52% to 76% correct answers on 500 internal questions, a helpdesk assistant that cut the median time to resolve a ticket from 20 minutes to 6, a tool for drafting and comparing contracts that brought legal review from 5 days to 2, and an integration that sends signed invoices from the QAD ERP to Malaysia’s tax system.
+- PwC India, Technology consulting intern, May–Jul 2023: Demand forecasts for more than 50 products with XGBoost and SARIMA, with 15% less error than the baseline.
 
 ## Profiles and contact
 
