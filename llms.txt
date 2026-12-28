@@ -13,6 +13,7 @@
 
 - [Home](https://harishmanoharan.com/)
 - [About](https://harishmanoharan.com/about/)
+- [Projects](https://harishmanoharan.com/projects/)
 - [Work](https://harishmanoharan.com/work/)
 - [Resume (PDF)](https://harishmanoharan.com/HarishManoharan.pdf)
 
