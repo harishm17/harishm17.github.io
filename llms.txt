@@ -1,8 +1,8 @@
 # Harish Manoharan
 
-> Harish Manoharan, software engineer in the San Francisco Bay Area: AI agents, their evals and the backend services behind them. UT Dallas and IIT Madras.
+> Harish Manoharan, a software engineer in the San Francisco Bay Area who builds AI agents and the backend systems they run on. UT Dallas and IIT Madras.
 
-- Role: Software engineer building AI agents and the backend they run on.
+- Role: Software engineer who builds AI agents and the backend systems they run on.
 - Titles: Software Engineer, AI Engineer
 - Location: San Francisco Bay Area
 - Education: M.S. Computer Science, The University of Texas at Dallas, 2026
@@ -29,7 +29,7 @@
 
 ## Experience
 
-- Purgo AI, Intern for a year, then software engineer, Jun 2025–Nov 2026: The agent reads a data team’s ticket and writes the PySpark, SQL or dbt code for it. The hard part is a table the ticket needs but never mentions. My retrieval starts from the dbt models the ticket does name, reads their SQL and follows the lineage to the missing tables, with no extra model call. Semantic search over Iceberg catalogs finds more. My retrieval work cut the source tables the agent missed by about 70%. I also built the rules that catch code that would fail on a Databricks cluster, and the step that keeps the best draft when every attempt fails.
+- Purgo AI, Intern for a year, then software engineer, Jun 2025–Nov 2026: I worked on an agent that reads a data team’s ticket and writes the PySpark or SQL for it. Tickets often leave out a table that the job depends on, and without it the code comes out wrong. I designed the step that finds those tables. It starts from the tables the ticket does name, reads the SQL that built them and follows the lineage back to their sources, which takes no extra LLM call. A semantic search over the Iceberg catalogs turns up more. That cut the number of tables it missed by about 70%. I also wrote the rules that catch code that would fail on a Databricks cluster. If every attempt still fails, the agent returns the best of its drafts, and I built that step too.
 - Digitus Business Solutions, Software engineer intern, May–Jul 2024: A text-to-SQL agent that went from 52% to 76% correct answers on 500 internal questions, a helpdesk assistant that cut the median time to resolve a ticket from 20 minutes to 6, a tool for drafting and comparing contracts that brought legal review from 5 days to 2, and an integration that sends signed invoices from the QAD ERP to Malaysia’s tax system.
 - PwC India, Technology consulting intern, May–Jul 2023: Demand forecasts for more than 50 products with XGBoost and SARIMA, with 15% less error than the baseline.
 
